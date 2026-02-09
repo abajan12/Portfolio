@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muhammad Abubakar Afzal — Advanced Portfolio</title>
+  <meta name="description" content="Advanced portfolio landing page — .NET Developer, REST APIs, SQL Server." />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="icon" href="/assets/favicon-BVvhc23G.svg" type="image/svg+xml" />
+
+  <script async src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script type="module" crossorigin src="/assets/index-BeXnKili.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DfI0aCXl.css">
+</head>
+
+<body>
+  <header class="nav">
+    <div class="navin">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Abubakar <small>Portfolio</small></span>
+      </a>
+
+      <div class="spacer"></div>
+
+      <nav class="navlinks" aria-label="Primary">
+        <a class="pill" data-link href="#projects">Projects</a>
+        <a class="pill" data-link href="#skills">Skills</a>
+        <a class="pill" data-link href="#experience">Experience</a>
+        <a class="pill" data-link href="#testimonials">Reviews</a>
+        <a class="pill" data-link href="#contact">Contact</a>
+      </nav>
+
+      <button class="iconbtn" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">
+        <span id="themeIcon">🌙</span>
+      </button>
+
+      <a class="pill primary" href="#contact">Let’s work</a>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+
+    <!-- HERO -->
+    <section class="hero reveal" aria-label="Intro">
+      <div class="herogrid">
+        <div>
+          <div class="kicker"><code>.NET</code> Full-Stack Developer</div>
+          <h1>
+            Muhammad Abubakar Afzal
+            <span style="display:block; font-size:.62em; margin-top:10px; color:var(--muted); font-weight:1000;">
+              Backend + Frontend • REST APIs • SQL Server
+            </span>
+          </h1>
+          <p class="sub">
+            I build clean, reliable software for real businesses—dashboards, workflows, and data-driven web apps.
+            Comfortable with ASP.NET WebForms, Web API, SQL Server, and modern UI with Bootstrap.
+          </p>
+
+          <div class="ctarow">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="#contact">Contact</a>
+            <a class="btn ghost" href="#" id="cvBtn" title="Download CV">Download CV</a>
+          </div>
+
+          <div class="tags" aria-label="Highlights">
+            <span class="tag">✅ On-prem apps</span>
+            <span class="tag">⚡ Fast delivery</span>
+            <span class="tag">🔒 Secure & structured</span>
+            <span class="tag">🧠 Problem solver</span>
+            <span class="tag">📊 Dashboards</span>
+          </div>
+        </div>
+
+        <aside class="side">
+          <div class="profile">
+            <div class="avatar" aria-hidden="true">MA</div>
+            <div>
+              <b>Available for freelance</b>
+              <span>Islamabad, Pakistan • Remote</span>
+            </div>
+          </div>
+
+          <div class="stats" role="list">
+            <div class="stat" role="listitem">
+              <div class="n" data-count="12">0</div>
+              <div class="l">Modules delivered</div>
+            </div>
+            <div class="stat" role="listitem">
+              <div class="n" data-count="7">0</div>
+              <div class="l">Months recent exp.</div>
+            </div>
+            <div class="stat" role="listitem">
+              <div class="n" data-count="20">0</div>
+              <div class="l">SQL reports optimized</div>
+            </div>
+            <div class="stat" role="listitem">
+              <div class="n" data-count="15">0</div>
+              <div class="l">APIs built</div>
+            </div>
+          </div>
+
+          <div class="note">
+            <b style="display:block; margin-bottom:6px;">Quick pitch</b>
+            Need a solid dashboard, admin panel, or workflow system? I can ship production-ready features with clean code and SQL performance in mind.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card reveal" aria-label="Projects">
+      <div class="hd">
+        <div>
+          <h2>Projects</h2>
+          <p>Filter projects and open details (modal).</p>
+        </div>
+        <div class="miniicon" aria-hidden="true">★</div>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="Project filters">
+        <button class="fbtn active" data-filter="all" role="tab">All</button>
+        <button class="fbtn" data-filter="web" role="tab">Web</button>
+        <button class="fbtn" data-filter="api" role="tab">API</button>
+        <button class="fbtn" data-filter="desktop" role="tab">Desktop</button>
+      </div>
+
+      <div class="projs" id="projGrid">
+        <!-- Item -->
+        <article class="p" data-type="web" data-title="Incident Reporting System"
+                 data-meta="WebForms • SQL Server • Workflow"
+                 data-desc="Role-based incident reporting dashboard with step-based workflow, validations, approvals, and reporting views."
+                 data-bullets="Role based access & approvals|Stepper workflow statuses|Grid filtering + export ready|Stored procedures + performance tuning|Bootstrap UI consistency">
+          <div class="top">
+            <div>
+              <div class="title">Incident Reporting System</div>
+              <div class="meta">WebForms • SQL Server • Workflow</div>
+            </div>
+            <button class="btn" style="padding:10px 12px" data-open>Details</button>
+          </div>
+          <div class="desc">Role-based incident reporting dashboard with step-based workflow, validations, approvals, and reporting views.</div>
+          <div class="chips">
+            <span class="chip">WebForms</span><span class="chip">Stored Procs</span><span class="chip">Bootstrap 5</span><span class="chip">GridView</span>
+          </div>
+          <a class="plink" href="#contact">Request demo →</a>
+        </article>
+
+        <article class="p" data-type="desktop" data-title="Screen Recording App"
+                 data-meta=".NET • 64-bit • Full HD"
+                 data-desc="Desktop recorder with voice/system audio settings, recording controls, and a library for playback + export."
+                 data-bullets="Full HD recording|Mic/System audio toggles|Library with playback|64-bit build|Export formats (extendable)">
+          <div class="top">
+            <div>
+              <div class="title">Screen Recording App</div>
+              <div class="meta">.NET • 64-bit • Full HD</div>
+            </div>
+            <button class="btn" style="padding:10px 12px" data-open>Details</button>
+          </div>
+          <div class="desc">Desktop recorder with voice/system audio settings, recording controls, and a library for playback + export.</div>
+          <div class="chips">
+            <span class="chip">.NET</span><span class="chip">Windows</span><span class="chip">Media</span><span class="chip">UX</span>
+          </div>
+          <a class="plink" href="#contact">Ask for code walk-through →</a>
+        </article>
+
+        <article class="p" data-type="api" data-title="Clinic / Appointment APIs"
+                 data-meta="ASP.NET Web API • Validation"
+                 data-desc="REST endpoints for patient registration, appointments, and data validation backed by SQL Server procedures."
+                 data-bullets="Model validation + error handling|SQL Server stored procedures|Pagination-ready responses|Secure patterns (extendable)|Clean C# models">
+          <div class="top">
+            <div>
+              <div class="title">Clinic / Appointment APIs</div>
+              <div class="meta">ASP.NET Web API • Validation</div>
+            </div>
+            <button class="btn" style="padding:10px 12px" data-open>Details</button>
+          </div>
+          <div class="desc">REST endpoints for patient registration, appointments, and validation backed by SQL Server procedures.</div>
+          <div class="chips">
+            <span class="chip">Web API</span><span class="chip">C#</span><span class="chip">SQL</span><span class="chip">JSON</span>
+          </div>
+          <a class="plink" href="#contact">Need an API like this? →</a>
+        </article>
+
+        <article class="p" data-type="web" data-title="Hospital KPI Dashboard"
+                 data-meta="Charts • KPIs • Reports"
+                 data-desc="Interactive charts for patient distribution and service status (filled/non-filled) to support operational decisions."
+                 data-bullets="KPI cards & charts|Department-wise analytics|SQL report tuning|Export-ready views|Role-based visibility">
+          <div class="top">
+            <div>
+              <div class="title">Hospital KPI Dashboard</div>
+              <div class="meta">Charts • KPIs • Reports</div>
+            </div>
+            <button class="btn" style="padding:10px 12px" data-open>Details</button>
+          </div>
+          <div class="desc">Interactive charts for patient distribution and service status (filled/non-filled) to support operations decisions.</div>
+          <div class="chips">
+            <span class="chip">SQL</span><span class="chip">C#</span><span class="chip">Reporting</span><span class="chip">Performance</span>
+          </div>
+          <a class="plink" href="#contact">Let’s build a dashboard →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="grid" aria-label="Skills">
+      <article class="card reveal">
+        <div class="hd">
+          <div>
+            <h2>Skills</h2>
+            <p>Core stack with proficiency levels.</p>
+          </div>
+          <div class="miniicon" aria-hidden="true">🧩</div>
+        </div>
+        <div class="bd">
+          <div class="skillgrid">
+            <div class="skill" data-skill="92">
+              <div class="row"><b>C# / .NET</b><span>92%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" data-skill="90">
+              <div class="row"><b>SQL Server (SPs, Joins, Indexing)</b><span>90%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" data-skill="86">
+              <div class="row"><b>ASP.NET WebForms</b><span>86%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" data-skill="84">
+              <div class="row"><b>ASP.NET Web API (REST)</b><span>84%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" data-skill="80">
+              <div class="row"><b>Bootstrap UI / Responsive Layout</b><span>80%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- EXPERIENCE -->
+      <article id="experience" class="card reveal">
+        <div class="hd">
+          <div>
+            <h2>Experience</h2>
+            <p>Timeline summary (edit as needed).</p>
+          </div>
+          <div class="miniicon" aria-hidden="true">📌</div>
+        </div>
+        <div class="bd">
+          <div class="timeline">
+            <div class="titem">
+              <div class="tbullet">1</div>
+              <div>
+                <b>Riphah MaxTech — Software Developer</b>
+                <div class="sm">Islamabad • 2024 • 7 months</div>
+                <div class="tx">Built modules for hospital systems: backend + frontend, SQL reports, APIs, UI modernization, performance fixes.</div>
+              </div>
+            </div>
+            <div class="titem">
+              <div class="tbullet">2</div>
+              <div>
+                <b>BS Computer Science</b>
+                <div class="sm">The University of Faisalabad</div>
+                <div class="tx">Strong fundamentals: software engineering, databases, OOP, and applied development projects.</div>
+              </div>
+            </div>
+            <div class="titem">
+              <div class="tbullet">3</div>
+              <div>
+                <b>Freelance / Contract</b>
+                <div class="sm">Remote • On-site</div>
+                <div class="tx">Available for dashboards, admin panels, workflow systems, APIs, and SQL optimization tasks.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="card reveal" aria-label="Testimonials">
+      <div class="hd">
+        <div>
+          <h2>Reviews</h2>
+          <p>Sample testimonials (replace with real).</p>
+        </div>
+        <div class="miniicon" aria-hidden="true">💬</div>
+      </div>
+      <div class="bd">
+        <div class="testi">
+          <div class="quote" id="quoteBox">
+            <p id="qText">“Delivered our workflow module with clean code and strong SQL performance. Communication was excellent.”</p>
+            <div>
+              <b id="qName">Project Manager</b>
+              <div class="qmeta" id="qMeta">Enterprise Web App</div>
+            </div>
+          </div>
+          <div class="qnav">
+            <button class="btn" type="button" id="qPrev">Prev</button>
+            <button class="btn" type="button" id="qNext">Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card reveal" aria-label="Contact">
+      <div class="hd">
+        <div>
+          <h2>Contact</h2>
+          <p>Form validation + quick contact cards.</p>
+        </div>
+        <div class="miniicon" aria-hidden="true">✉</div>
+      </div>
+
+      <div class="bd">
+        <div class="contact">
+          <div>
+            <form id="contactForm">
+              <input id="cName" type="text" placeholder="Your name" required />
+              <input id="cEmail" type="email" placeholder="Your email" required />
+              <input id="cSubject" type="text" placeholder="Subject (e.g., Dashboard + API)" required />
+              <textarea id="cMsg" placeholder="Tell me about your project..." required></textarea>
+              <button class="btn primary" type="submit">Send Message</button>
+              <div class="hint">
+                Demo mode: shows a toast. For real submit, connect to your API or use mailto.
+              </div>
+            </form>
+          </div>
+
+          <div class="info">
+            <div class="ibox">
+              <div class="b">☎</div>
+              <div>
+                <b>WhatsApp / Phone</b>
+                <span>Add your number here (e.g., +92…)</span>
+              </div>
+            </div>
+            <div class="ibox">
+              <div class="b">in</div>
+              <div>
+                <b>LinkedIn</b>
+                <span>Update: linkedin.com/in/your-handle</span>
+              </div>
+            </div>
+            <div class="ibox">
+              <div class="b">GH</div>
+              <div>
+                <b>GitHub</b>
+                <span>Update: github.com/your-handle</span>
+              </div>
+            </div>
+            <div class="note" style="margin:0">
+              <b style="display:block; margin-bottom:6px;">Want it more premium?</b>
+              I can add: project screenshots gallery, blog section, pricing, and API-connected contact form.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> Muhammad Abubakar Afzal • Advanced Single-File Portfolio</div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap">
+        <a class="pill" href="#projects">Projects</a>
+        <a class="pill" href="#skills">Skills</a>
+        <a class="pill" href="#contact">Contact</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Back to top -->
+  <button class="topbtn" id="topBtn" aria-label="Back to top" title="Back to top">
+    <span>↑</span>
+  </button>
+
+  <!-- Project Modal -->
+  <div class="modal" id="modal">
+    <div class="modalbox" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <div class="modalhd">
+        <b id="mTitle">Project Title</b>
+        <button class="close" id="mClose" aria-label="Close">✕</button>
+      </div>
+      <div class="modalbd">
+        <div class="qmeta" id="mMeta"></div>
+        <p id="mDesc"></p>
+        <ul id="mList"></ul>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:6px">
+          <a class="btn primary" href="#contact" id="mCta">Contact about this</a>
+          <button class="btn" type="button" id="mOk">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">
+    <div class="tbox" id="toastText">Saved</div>
+  </div>
+
+  <script>
+    // ===== Helpers =====
+    const $ = (q, el=document) => el.querySelector(q);
+    const $$ = (q, el=document) => Array.from(el.querySelectorAll(q));
+
+    // ===== Year =====
+    $("#year").textContent = new Date().getFullYear();
+
+    // ===== Theme Toggle (persist) =====
+    const themeBtn = $("#themeBtn");
+    const themeIcon = $("#themeIcon");
+    const savedTheme = localStorage.getItem("theme");
+    if(savedTheme){
+      document.documentElement.setAttribute("data-theme", savedTheme);
+      themeIcon.textContent = savedTheme === "light" ? "☀️" : "🌙";
+    }
+
+    themeBtn.addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme") || "dark";
+      const next = cur === "light" ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("theme", next);
+      themeIcon.textContent = next === "light" ? "☀️" : "🌙";
+      showToast("Theme: " + next);
+    });
+
+    // ===== Smooth scroll for internal links =====
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest('a[href^="#"]');
+      if(!a) return;
+      const id = a.getAttribute("href");
+      if(id.length < 2) return;
+      const el = document.querySelector(id);
+      if(!el) return;
+      e.preventDefault();
+      el.scrollIntoView({behavior:"smooth", block:"start"});
+      history.pushState(null, "", id);
+    });
+
+    // ===== Back to top =====
+    const topBtn = $("#topBtn");
+    window.addEventListener("scroll", () => {
+      if(window.scrollY > 700) topBtn.classList.add("show");
+      else topBtn.classList.remove("show");
+    });
+    topBtn.addEventListener("click", () => {
+      window.scrollTo({top:0, behavior:"smooth"});
+    });
+
+    // ===== Reveal animations + bars + counters when visible =====
+    const revealEls = $$(".reveal");
+    const skillEls = $$(".skill");
+    const counters = $$("[data-count]");
+    let countersDone = false;
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if(en.isIntersecting){
+          en.target.classList.add("in");
+
+          // Skills bars fill
+          if(en.target.id === "skills"){
+            skillEls.forEach(s => {
+              const pct = +s.getAttribute("data-skill");
+              const bar = s.querySelector(".bar > i");
+              bar.style.width = pct + "%";
+            });
+          }
+
+          // Counters in hero (only once)
+          if(!countersDone && en.target.classList.contains("hero")){
+            countersDone = true;
+            counters.forEach(el => animateCount(el, +el.getAttribute("data-count"), 950));
+          }
+        }
+      });
+    }, {threshold: 0.18});
+
+    revealEls.forEach(el => io.observe(el));
+    // Observe hero for counters
+    io.observe($(".hero"));
+
+    function animateCount(el, to, ms){
+      const from = 0;
+      const start = performance.now();
+      const step = (t) => {
+        const p = Math.min((t - start) / ms, 1);
+        const val = Math.round(from + (to - from) * easeOutCubic(p));
+        el.textContent = val;
+        if(p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }
+    function easeOutCubic(x){ return 1 - Math.pow(1 - x, 3); }
+
+    // ===== Scrollspy active nav =====
+    const links = $$("[data-link]");
+    const sections = links
+      .map(a => document.querySelector(a.getAttribute("href")))
+      .filter(Boolean);
+
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if(en.isIntersecting){
+          const id = "#" + en.target.id;
+          links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === id));
+        }
+      });
+    }, {threshold: 0.55});
+
+    sections.forEach(s => spy.observe(s));
+
+    // ===== Projects filter =====
+    const fbtns = $$(".fbtn");
+    const projItems = $$(".p");
+    fbtns.forEach(b => b.addEventListener("click", () => {
+      fbtns.forEach(x => x.classList.remove("active"));
+      b.classList.add("active");
+      const f = b.getAttribute("data-filter");
+      projItems.forEach(p => {
+        const ok = (f === "all") || (p.getAttribute("data-type") === f);
+        p.style.display = ok ? "grid" : "none";
+      });
+    }));
+
+    // ===== Project Modal =====
+    const modal = $("#modal");
+    const mTitle = $("#mTitle");
+    const mMeta = $("#mMeta");
+    const mDesc = $("#mDesc");
+    const mList = $("#mList");
+    const mClose = $("#mClose");
+    const mOk = $("#mOk");
+
+    function openModal(item){
+      mTitle.textContent = item.getAttribute("data-title");
+      mMeta.textContent  = item.getAttribute("data-meta");
+      mDesc.textContent  = item.getAttribute("data-desc");
+
+      const bullets = (item.getAttribute("data-bullets") || "").split("|").filter(Boolean);
+      mList.innerHTML = bullets.map(x => `<li>${escapeHtml(x)}</li>`).join("");
+
+      modal.classList.add("show");
+      document.body.style.overflow = "hidden";
+    }
+    function closeModal(){
+      modal.classList.remove("show");
+      document.body.style.overflow = "";
+    }
+
+    $("#projGrid").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-open]");
+      if(!btn) return;
+      const item = e.target.closest(".p");
+      if(item) openModal(item);
+    });
+
+    mClose.addEventListener("click", closeModal);
+    mOk.addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if(e.target === modal) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if(e.key === "Escape" && modal.classList.contains("show")) closeModal();
+    });
+
+    function escapeHtml(str){
+      return str.replace(/[&<>"']/g, (m) => ({
+        "&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;"
+      }[m]));
+    }
+
+    // ===== Testimonials slider =====
+    const quotes = [
+      { text: "“Delivered our workflow module with clean code and strong SQL performance. Communication was excellent.”", name:"Project Manager", meta:"Enterprise Web App" },
+      { text: "“Fast turnaround, and the UI theme became consistent across pages. Great attention to detail.”", name:"Team Lead", meta:"Dashboard Modernization" },
+      { text: "“API endpoints were clean and well-validated, and the SQL procedures were optimized.”", name:"Product Owner", meta:"Clinic APIs" }
+    ];
+    let qi = 0;
+    const qText = $("#qText"), qName = $("#qName"), qMeta = $("#qMeta");
+    $("#qPrev").addEventListener("click", () => setQ(qi - 1));
+    $("#qNext").addEventListener("click", () => setQ(qi + 1));
+    function setQ(n){
+      qi = (n + quotes.length) % quotes.length;
+      qText.textContent = quotes[qi].text;
+      qName.textContent = quotes[qi].name;
+      qMeta.textContent = quotes[qi].meta;
+    }
+
+    // ===== Contact form validation (demo) =====
+    const form = $("#contactForm");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = $("#cName").value.trim();
+      const email = $("#cEmail").value.trim();
+      const subject = $("#cSubject").value.trim();
+      const msg = $("#cMsg").value.trim();
+
+      if(!name || !email || !subject || !msg){
+        showToast("Please fill all fields.");
+        return;
+      }
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+        showToast("Enter a valid email.");
+        return;
+      }
+
+      // demo success
+      form.reset();
+      showToast("Message prepared ✅ (connect to API for real submit)");
+    });
+
+    // ===== CV button (placeholder) =====
+    $("#cvBtn").addEventListener("click", (e) => {
+      e.preventDefault();
+      showToast("Add your CV file link here (PDF).");
+      // Example:
+      // window.open("assets/Abubakar-CV.pdf", "_blank");
+    });
+
+    // ===== Toast =====
+    let toastTimer = null;
+    function showToast(text){
+      const t = $("#toast");
+      $("#toastText").textContent = text;
+      t.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove("show"), 2200);
+    }
+  </script>
+</body>
+</html>
