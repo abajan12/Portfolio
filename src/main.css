@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import existing custom styles so they can override Tailwind where needed */
+@import "../styles/styles.css";
